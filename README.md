@@ -3,7 +3,7 @@
 
 A real-time, fast-food counter management system built for pizza shops to manage orders from counter to kitchen. No more shouting orders in the kitchen!
 
-**Live Demo:** https://rehan782101-beep.github.io/zoro-pizza-counter-app/
+**Live Demo:** https://meek-tiramisu-4756dc.netlify.app
 **Video Demo:** [Add LinkedIn video link]
 
 ![Zoro Pizza Banner](https://via.placeholder.com/800x400?text=Add+Your+App+Screenshot+Here)
